@@ -9,7 +9,7 @@ To build:
 ```
 % ./autogen.sh
 % ./configure --prefix=/path/to/cray-tests/install/dir --with-libfabric=/path/to/libfabric/install/dir --with-pmi=/opt/cray/pmi/default
-% make install
+% make
 ```
 
 To run:
