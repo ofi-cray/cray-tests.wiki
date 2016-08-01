@@ -1,4 +1,4 @@
-This repository is tests primarily targeting the libfabric GNI provider.
+This repository is for tests primarily targeting the libfabric GNI provider.
 
 # How to build and run #
 
